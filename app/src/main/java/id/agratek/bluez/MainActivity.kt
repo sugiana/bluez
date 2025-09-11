@@ -431,7 +431,7 @@ class MainActivity : AppCompatActivity() {
                     grantResults[permissions.indexOf(Manifest.permission.ACCESS_FINE_LOCATION)] != PackageManager.PERMISSION_GRANTED &&
                     Build.VERSION.SDK_INT < Build.VERSION_CODES.S) {
                     Toast.makeText(this,
-                        getString(R.string.locationo_permission_is_important), Toast.LENGTH_LONG).show()
+                        getString(R.string.location_permission_is_important), Toast.LENGTH_LONG).show()
                 }
                  if (permissions.contains(Manifest.permission.BLUETOOTH_SCAN) && 
                     grantResults[permissions.indexOf(Manifest.permission.BLUETOOTH_SCAN)] != PackageManager.PERMISSION_GRANTED &&

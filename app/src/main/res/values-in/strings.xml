@@ -27,7 +27,7 @@
     <string name="all_requested_bluetooth_permissions">Semua izin Bluetooth yang diminta diberikan.</string>
     <string name="permission_is_granted">Izin diberikan, tapi Layanan Lokasi mungkin perlu diaktifkan untuk pemindaian.</string>
     <string name="some_bluetooth_permissions_are_denied">Beberapa izin Bluetooth ditolak. Fungsi mungkin terbatas.</string>
-    <string name="locationo_permission_is_important">Izin Lokasi penting untuk pemindaian</string>
+    <string name="location_permission_is_important">Izin Lokasi penting untuk pemindaian</string>
     <string name="bluetooth_scan_permission">Izin Pindai Bluetooth penting untuk menemukan perangkat.</string>
     <string name="no_new_devices">Tidak ada perangkat baru ditemukan.</string>
     <string name="select_bluetooth_device">Pilih Perangkat Bluetooth</string>

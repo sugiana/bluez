@@ -27,7 +27,7 @@
     <string name="all_requested_bluetooth_permissions">All requested Bluetooth permissions are granted.</string>
     <string name="permission_is_granted">Permission is granted, but Location Services may need to be enabled for scanning.</string>
     <string name="some_bluetooth_permissions_are_denied">Some Bluetooth permissions are denied. Functionality may be limited.</string>
-    <string name="locationo_permission_is_important">Locationo Permission is important for scanning</string>
+    <string name="location_permission_is_important">Location Permission is important for scanning</string>
     <string name="bluetooth_scan_permission">Bluetooth Scan permission is important to discover devices.</string>
     <string name="no_new_devices">No new devices were found.</string>
     <string name="select_bluetooth_device">Select Bluetooth Device</string>
@@ -51,7 +51,7 @@
     <string name="connection_lost">Connection lost</string>
     <string name="failed_to_send_message">Failed to send message</string>
     <string name="scan">Scan</string>
-    <string name="type_a_message">Type a message ...</string>
+    <string name="type_a_message">Type a message …</string>
     <string name="send">Send</string>
     <string name="disconnect">Disconnect</string>
     <string name="disconnected_ready_to_scan">Disconnected. Ready to scan.</string>
