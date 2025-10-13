@@ -17,7 +17,7 @@
     <string name="bluetooth_connect_permission_is_required">BLUETOOTH_CONNECT permission is required to get device details</string>
     <string name="previous_scan_stopped">Previous scan stopped</string>
     <string name="bluetooth_scan_permission_is_required_to_stop_scanning">BLUETOOTH_SCAN permission is required to stop scanning</string>
-    <string name="scan_device">Scan device ...</string>
+    <string name="scan_device">Scan device …</string>
     <string name="scan_failed">Scan failed. Make sure Bluetooth and Location Services are enabled, and permission are granted</string>
     <string name="this_device_does_not_support_bluetooth">This device does not support Bluetooth</string>
     <string name="location_services_needs_to_be_enabled">Location Services needs to be enabled to find Bluetooth devices. Enable it now?</string>
